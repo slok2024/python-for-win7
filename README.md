@@ -14,8 +14,8 @@ Python 官方自 **3.9** 起正式停止支持 Windows 7，且在 **3.8.10** 之
 
 | 文件名 | 适用系统 | 特性说明 |
 | :--- | :--- | :--- |
-| `cpython-3.8.20+20240909-x86_64-pc-windows-msvc-shared-install_only.tar.gz` | **Windows 7 64位 (x64)** | 推荐 64 位系统使用，性能完整，支持大内存 |
-| `cpython-3.8.20+20240909-i686-pc-windows-msvc-shared-install_only.tar.gz` | **Windows 7 32位 (x86)** | 兼容 32 位系统；用其打包的程序可同时在 32/64 位 Win7 上运行 |
+| `cpython-3.8.20-x64-win7.zip` | **Windows 7 64位 (x64)** | 推荐 64 位系统使用，性能完整，支持大内存 |
+| `cpython-3.8.20-x32-win7.zipz` | **Windows 7 32位 (x86)** | 兼容 32 位系统；用其打包的程序可同时在 32/64 位 Win7 上运行 |
 
 > **说明**：所选版本均为 **`shared-install_only`** 构建，保留了独立的 `python38.dll`（与官方安装包结构一致），可正常支持 PyInstaller 打包及各类 C/C++ 扩展库调用。
 
