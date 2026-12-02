@@ -30,3 +30,27 @@ Python 官方自 **3.9** 起正式停止支持 Windows 7，且在 **3.8.10** 之
    ```bat
    C:\Python38\python.exe --version
    C:\Python38\python.exe -m pip install --upgrade pip
+
+
+   配置环境变量（可选）
+
+如需在任意命令行窗口直接输入 python 或 pip，请将以下两个路径加入系统环境变量 Path 中：
+
+C:\Python38
+
+C:\Python38\Scripts
+
+⚠️ Windows 7 运行前置要求
+在老旧 Win7 环境中运行 Python 3.8，需确保系统满足以下条件，否则可能提示缺失 api-ms-win-core-path-l1-2-0.dll 或 ucrtbase.dll：
+
+系统已升级至 Windows 7 Service Pack 1 (SP1)。
+
+已安装系统更新补丁 KB2533623（或包含该补丁的 KB3063858）。
+
+已安装通用 C 运行库 Universal C Runtime (KB2999226) 或 Microsoft Visual C++ 2015–2022 Redistributable。
+
+🔗 致谢与构建来源
+原始预编译构建产物来自：astral-sh/python-build-standalone (20240909)
+
+本仓库仅做归档分流，方便国内及 Win7 开发者直接获取。
+
